@@ -2,10 +2,10 @@
 layout: area
 area: automation
 order: 4
-title: Industrial Automation
-short: Automated production machines and PLC equipment, built, wired and tested.
-summary: Building, wiring and testing automated production machinery and PLC control equipment.
-highlights: [PLC, Control wiring, Machine assembly, Machining]
+title: Industrial Automation & Drones
+short: Automated production machines, PLC equipment and drones, built, wired and tested.
+summary: Building, wiring and testing automated production machinery and PLC control equipment, and building drones.
+highlights: [PLC, Control wiring, Machine assembly, Drones]
 skills:
   - PLC fundamentals
   - Industrial control wiring

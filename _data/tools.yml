@@ -1,0 +1,41 @@
+# "Tools, machines & software" section on the home page. Order here = order on the page.
+
+# Machines and tools: one photo card each.
+#   name:    card title
+#   image:   optional photo in assets/images/tools/ (e.g. tools/cnc.jpg).
+#            Leave it out and a plain placeholder shows instead.
+#   details: optional short line, e.g. the machine model or what you use it for.
+machines:
+  - name: 5-axis CNC machine
+    # image: tools/cnc.jpg
+    # details: Machine model, what you've made on it
+
+  - name: 3D printers
+    # image: tools/3d-printer.jpg
+    # details: Printer models, materials
+
+  - name: Welding
+    # image: tools/welding.jpg
+    # details: Welding types
+
+  - name: Power tools
+    # image: tools/power-tools.jpg
+    # details: Drills, saws, grinders
+
+  - name: Soldering
+    # image: tools/soldering.jpg
+    # details: Through-hole and SMD
+
+# Software: shown as a list of labels. Add or remove names freely.
+software:
+  - SolidWorks
+  - Autodesk Inventor
+  - Fusion 360
+  - MATLAB
+  - ROS 2
+  - Isaac Sim
+  - MuJoCo
+  - Python
+  - C / ESP-IDF
+  - Arduino
+  - EasyEDA

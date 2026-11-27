@@ -11,5 +11,3 @@ Built with [Jekyll](https://jekyllrb.com/) and hosted on GitHub Pages.
 | `_layouts/`, `_includes/` | Page templates |
 | `css/` | Styles |
 | `assets/` | Resume and images |
-
-To preview locally, run `jekyll serve` and open http://localhost:4000.
